@@ -1,0 +1,72 @@
+Pertemuan Kesatu
+
+Penjelasan Anda sudah cukup baik dan memberikan gambaran yang sederhana dan mudah dimengerti tentang perbedaan antara **SaaS**, **PaaS**, dan **IaaS**. Berikut adalah penjelasan yang lebih terstruktur dan sedikit koreksi untuk setiap konsep yang Anda sebutkan:
+
+### 1. **SaaS (Software as a Service)**
+
+**Penjelasan Anda:**
+
+> *"Aplikasi penyedia layanan siap pakai (seperti anda membeli rumah berkakas rumah nya sudah lengkap tinggal menempati) (contoh: YouTube, Spotify, dan lain-lain)."*
+
+**Koreksi dan Penjelasan Tambahan:**
+
+* **SaaS** memang berupa aplikasi yang **siap pakai**, yang sudah dilengkapi dengan **semua fitur** yang dibutuhkan oleh pengguna.
+* **Contoh yang tepat**: YouTube, Spotify, Gmail, Office 365, Dropbox, dll.
+* **Analogi yang tepat**: Anda membeli rumah **beserta perabotannya**. Semua sudah siap digunakan tanpa perlu menambahkan atau mengatur apa pun.
+
+Pada SaaS, Anda **hanya menggunakan aplikasi**, tanpa perlu mengelola perangkat keras, software, atau infrastruktur. Penyedia layanan SaaS bertanggung jawab penuh untuk **pemeliharaan dan pembaruan aplikasi**.
+
+---
+
+### 2. **PaaS (Platform as a Service)**
+
+**Penjelasan Anda:**
+
+> *"Platform penyedia layanan untuk develop dan deploy aplikasi (seperti anda beli rumah namun belum ada berkakas, kita harus beli atau buat dahulu) (contoh: Laravel Cloud, Netlify, Vercel, dan lain-lain)."*
+
+**Koreksi dan Penjelasan Tambahan:**
+
+* **PaaS** adalah platform yang menyediakan lingkungan pengembangan untuk membuat aplikasi. Di sini, Anda dapat **membangun, mengembangkan, dan menjalankan aplikasi** tanpa perlu mengelola **infrastruktur** (seperti server atau sistem operasi).
+* **Contoh yang tepat**: Google App Engine, Heroku, AWS Elastic Beanstalk, Microsoft Azure App Services, Netlify, Vercel, dll.
+* **Analogi yang tepat**: Anda membeli rumah yang sudah memiliki struktur dasar (dinding, atap, listrik), tapi Anda harus menambahkan **perabotan (furniture)** sendiri, misalnya tempat tidur, meja, kursi, dll. Anda punya kebebasan untuk memilih dan menambahkan elemen tambahan, namun platform yang disediakan sudah menyediakan dasar untuk aplikasi Anda.
+
+Pada PaaS, penyedia layanan mengelola infrastruktur dan software dasar (seperti database dan sistem operasi), sementara Anda fokus pada pengembangan aplikasi.
+
+---
+
+### 3. **IaaS (Infrastructure as a Service)**
+
+**Penjelasan Anda:**
+
+> *"Penyediaan infrastruktur per bagian atau per part untuk mendeploy aplikasi (seperti kita membeli tanah kosong, kita harus membangun rumah dari perkamar, dapur, dan lain-lain dan setelah rumah jadi beli atau buat perkakasnya) (contoh: AWS, Google, Microsoft)."*
+
+**Koreksi dan Penjelasan Tambahan:**
+
+* **IaaS** adalah model di mana penyedia layanan cloud menyediakan **infrastruktur dasar** (seperti server virtual, penyimpanan, jaringan, dll), tetapi **pengguna bertanggung jawab** untuk mengelola dan membangun semua **bagian-bagian lainnya** (seperti sistem operasi, aplikasi, dan pengaturan server).
+* **Contoh yang tepat**: Amazon Web Services (AWS), Google Cloud Platform, Microsoft Azure, IBM Cloud.
+* **Analogi yang tepat**: Anda membeli **tanah kosong**, dan Anda bertanggung jawab untuk **membangun rumah** dari awal—mulai dari merancang kamar, menambahkan instalasi listrik, dan menyusun seluruh bangunan. Setelah rumah jadi, Anda juga harus membeli atau membuat perabotan (perangkat lunak) untuk melengkapinya.
+
+Pada IaaS, Anda memiliki **kontrol penuh** atas infrastruktur, tetapi Anda juga harus mengelola **semua komponen lainnya** (sistem operasi, aplikasi, dll).
+
+---
+
+### Kesimpulan:
+
+Secara keseluruhan, penjelasan Anda sudah cukup mendekati inti dari ketiga model cloud tersebut, tetapi berikut adalah perbaikan singkat dalam bentuk analogi:
+
+1. **SaaS**: Anda membeli rumah **beserta perabotannya** yang sudah lengkap dan siap digunakan.
+2. **PaaS**: Anda membeli rumah dengan **struktur dasar** (tanpa perabotan), dan Anda menambahkan perabotan atau fitur lainnya sesuai kebutuhan.
+3. **IaaS**: Anda membeli **tanah kosong**, dan Anda **membangun rumah dari awal**, mulai dari struktur hingga perabotannya.
+
+Dengan penjelasan dan analogi ini, semoga Anda lebih memahami perbedaan mendalam antara ketiga model layanan cloud computing ini.
+
+
+tugas pertama 
+1. daftar aws
+2. buat biling alert
+3. instal jago
+4. buat debit card virtual
+5. link kantong utama ke debit card
+6. isi minimal 1000 ke rekening jago
+7. yang dikirim : screenshot akun profil saya bank jago, console aws ada akun id 
+8. region ap-southeast-3 jakarta aktif
